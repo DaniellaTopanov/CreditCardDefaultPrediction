@@ -73,3 +73,10 @@ python -m jupyter lab credit_card_default.ipynb
 ```
 
 Run the cells in order. The notebook downloads the original Excel file from UCI and uses seed 42. The SVM fits and randomized search can take a while. The unscaled logistic baseline hit its iteration limit, so we used the scaled model for the comparison above. The package versions in requirements.txt are suggested ranges. The original environment was not locked.
+
+
+## Data source and project credits
+
+I-Cheng Yeh (2009). [Default of Credit Card Clients](https://doi.org/10.24432/C55S3H). UCI Machine Learning Repository. The dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We removed the ID, renamed the outcome, grouped education codes and derived features from the monthly records. The license applies to the source data.
+
+This portfolio version presents our team project at Ben-Gurion University. ChatGPT helped draft the README and notebook commentary and prepare the review workload chart from our saved results.
