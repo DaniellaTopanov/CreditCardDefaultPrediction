@@ -79,4 +79,4 @@ Run the cells in order. The notebook downloads the original Excel file from UCI 
 
 I-Cheng Yeh (2009). [Default of Credit Card Clients](https://doi.org/10.24432/C55S3H). UCI Machine Learning Repository. The dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We removed the ID, renamed the outcome, grouped education codes and derived features from the monthly records. The license applies to the source data.
 
-This portfolio version presents our team project at Ben-Gurion University. ChatGPT helped draft the README and notebook commentary and prepare the review workload chart from our saved results.
+This portfolio version presents our team project at Ben-Gurion University. 
